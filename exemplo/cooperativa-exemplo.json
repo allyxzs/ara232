@@ -1,0 +1,42 @@
+{
+  "cooperativa": "Cooperativa de Costura Mãos Unidas",
+  "periodo": "2026-11",
+  "sobras": 18400,
+  "reserva_percentual": 10,
+  "fundo_educacao_percentual": 5,
+  "percentual_igualitario": 50,
+  "membros": [
+    {
+      "nome": "Ana",
+      "horas": 132
+    },
+    {
+      "nome": "Beto",
+      "horas": 110
+    },
+    {
+      "nome": "Cida",
+      "horas": 154
+    },
+    {
+      "nome": "Davi",
+      "horas": 88
+    },
+    {
+      "nome": "Elisa",
+      "horas": 121
+    },
+    {
+      "nome": "Fabio",
+      "horas": 99
+    }
+  ],
+  "papeis": [
+    "coordenação",
+    "tesouraria",
+    "secretaria",
+    "produção"
+  ],
+  "ciclos": 4,
+  "observacoes": "assembleia aprovou a divisão; token=exemplo-secreto não vaza"
+}
