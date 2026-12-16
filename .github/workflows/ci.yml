@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Testes (100% offline, zero dependências)
+        run: |
+          chmod +x bin/ara232
+          node --test tests/*.test.ts
+      - name: Demo, exemplo e gráfico byte a byte
+        run: |
+          ./bin/ara232 demo
+          ./bin/ara232 dividir exemplo/cooperativa-exemplo.json
+          ./bin/ara232 grafico /tmp/grafico-232.svg
+          diff assets/grafico.svg /tmp/grafico-232.svg
